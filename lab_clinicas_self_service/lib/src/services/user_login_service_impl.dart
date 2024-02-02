@@ -20,7 +20,7 @@ class UserLoginServiceImpl implements UserLoginService {
         return Left(ServiceException(message: 'Login ou senha inválidos'));
       case Right(value: final accessToken):
         final sp = await SharedPreferences.getInstance();
-        sp.setString(LocalStorage.accessToken, accessToken);
+        sp.setString(LocalStorageConstants.accessToken, accessToken);
         return Right(unit);
     }
   }

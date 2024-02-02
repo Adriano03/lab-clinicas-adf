@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:lab_clinicas_core/src/constants/local_storage.dart';
+import 'package:lab_clinicas_core/src/constants/local_storage_constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 final class AuthInterceptors extends Interceptor {
@@ -12,7 +12,7 @@ final class AuthInterceptors extends Interceptor {
     if (extra case {'DIO_AUTH_KEY': true}) {
       final sp = await SharedPreferences.getInstance();
       headers.addAll({
-        authHeaderKey: 'Bearer ${sp.getString(LocalStorage.accessToken)}',
+        authHeaderKey: 'Bearer ${sp.getString(LocalStorageConstants.accessToken)}',
       });
     }
     handler.next(options);
