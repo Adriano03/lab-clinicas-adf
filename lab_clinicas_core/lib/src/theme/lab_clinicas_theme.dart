@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 final class LabClinicasTheme {
+  static const fontFamily = 'Montserrat';
   static const orangeColor = Color(0xFFFFAE45);
   static const lightOrangeColor = Color(0xFFFFEFE9);
   static const blueColor = Color(0xFF01BDD6);
@@ -14,23 +15,33 @@ final class LabClinicasTheme {
   static final lightTheme = ThemeData(
     colorScheme: ColorScheme.fromSeed(seedColor: lightOrangeColor),
     useMaterial3: true,
-    fontFamily: 'Montserrat',
+    fontFamily: fontFamily,
     scaffoldBackgroundColor: lightOrangeColor,
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
       fillColor: lightOrangeColor,
       labelStyle: const TextStyle(fontSize: 14, color: orangeColor, fontWeight: FontWeight.w700),
       floatingLabelStyle: const TextStyle(fontSize: 14, color: blueColor, fontWeight: FontWeight.w600),
+      border: _defaultInputBorder,
       enabledBorder: _defaultInputBorder,
       focusedBorder: _defaultInputBorder,
       errorBorder: _defaultInputBorder.copyWith(borderSide: const BorderSide(color: Colors.red)),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        backgroundColor: Colors.white,
+        side: const BorderSide(color: blueColor),
+        foregroundColor: blueColor,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        textStyle: const TextStyle(fontFamily: fontFamily, fontSize: 14, fontWeight: FontWeight.bold),
+      ),
     ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
           backgroundColor: blueColor,
           foregroundColor: Colors.white,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-          textStyle: const TextStyle(fontFamily: 'Montserrat', fontSize: 14, fontWeight: FontWeight.w700)),
+          textStyle: const TextStyle(fontFamily: fontFamily, fontSize: 14, fontWeight: FontWeight.w700)),
     ),
   );
   // Caso necessite criar o tema dark para o app

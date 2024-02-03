@@ -55,7 +55,9 @@ class _HomePageState extends State<HomePage> {
                 width: sizeOf.width,
                 height: 48,
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.of(context).pushReplacementNamed('/self-service');
+                  },
                   child: Text('Iniciar Terminal'.toUpperCase()),
                 ),
               ),
