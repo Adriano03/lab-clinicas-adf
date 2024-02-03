@@ -271,7 +271,6 @@ class _PatientPageState extends State<PatientPage> with PatientFormController, M
                       ),
                     ),
                     child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Expanded(
                           child: SizedBox(
