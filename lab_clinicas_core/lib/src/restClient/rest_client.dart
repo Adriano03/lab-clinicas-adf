@@ -7,8 +7,8 @@ final class RestClient extends DioForNative {
       : super(
           BaseOptions(
             // baseUrl: 'http://192.168.3.52:8080', // casa
-            baseUrl: 'http://192.168.10.48:8080', // trabalho
-            // baseUrl: baseUrl,
+            // baseUrl: 'http://192.168.10.48:8080', // trabalho
+            baseUrl: baseUrl,
             connectTimeout: const Duration(seconds: 10),
             receiveTimeout: const Duration(seconds: 10),
           ),
