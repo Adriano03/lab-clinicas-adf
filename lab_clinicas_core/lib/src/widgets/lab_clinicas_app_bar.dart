@@ -11,6 +11,7 @@ class LabClinicasAppBar extends AppBar {
             decoration: BoxDecoration(
               color: Colors.white,
               boxShadow: [
+                // ignore: deprecated_member_use
                 BoxShadow(color: Colors.black.withOpacity(0.5), offset: const Offset(0, 1), blurRadius: 4),
               ],
             ),

@@ -29,6 +29,7 @@ class _WhoIAmPageState extends State<WhoIAmPage> {
   Widget build(BuildContext context) {
     return PopScope(
       canPop: false,
+      // ignore: deprecated_member_use
       onPopInvoked: (didPop) {
         firtNameEC.clear();
         lastNameEC.clear();

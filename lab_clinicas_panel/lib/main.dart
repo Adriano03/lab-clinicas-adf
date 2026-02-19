@@ -23,7 +23,7 @@ class LabClinicasPanelApp extends StatelessWidget {
       pagesBuilders: [
         FlutterGetItPageBuilder(page: (context) => const SplashPage(), path: '/'),
       ],
-      pages: [
+      pages: const [
         LoginRouter(),
         PanelRouter(),
       ],

@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:lab_clinicas_core/lab_clinicas_core.dart';
 
 class PasswordTile extends StatelessWidget {
-  const PasswordTile({super.key});
+  final String password;
+  final String deskNumber;
+  const PasswordTile({super.key, required this.password, required this.deskNumber});
 
   @override
   Widget build(BuildContext context) {
@@ -13,15 +15,15 @@ class PasswordTile extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         border: Border.all(color: LabClinicasTheme.orangeColor),
       ),
-      child: const Column(
+      child: Column(
         children: [
           Text(
-            'PF0909',
-            style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: LabClinicasTheme.blueColor),
+            password,
+            style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: LabClinicasTheme.blueColor),
           ),
           Text(
-            'Guichê 01',
-            style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: LabClinicasTheme.orangeColor),
+            'Guichê $deskNumber',
+            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: LabClinicasTheme.orangeColor),
           ),
         ],
       ),
